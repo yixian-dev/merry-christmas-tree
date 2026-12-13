@@ -18,7 +18,9 @@
   <img src="https://img.shields.io/badge/Deployment-GitHub%20Pages-green?style=flat-square&logo=githubpages" alt="GitHub Pages">
   <img src="https://img.shields.io/badge/Responsive-Desktop%20%26%20Mobile-blue?style=flat-square" alt="Responsive">
 </p>
-
+<p align="center">
+  <img src="./preview.png" width="900" alt="Merry Christmas 3D Preview">
+</p>
 ---
 
 ## ✨ Introduction | 项目介绍
